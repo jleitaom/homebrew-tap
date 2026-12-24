@@ -1,6 +1,6 @@
 cask "gutter" do
-  version "0.3.1"
-  sha256 "6f5daa67553e0f6bb4bf25dae1729ad8cf507549af4e9d3d93ed6409bddb5e8d"
+  version "0.3.2"
+  sha256 "4ca0dfc5f90d8a56a3380077dfe5ffd328736df9b0c38117ea631cee8f587fb9"
 
   url "https://github.com/jleitaom/gutter/releases/download/v#{version}/Gutter-#{version}.zip"
   name "Gutter"
